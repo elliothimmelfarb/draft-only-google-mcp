@@ -4,7 +4,7 @@ This repo is a Gmail and Calendar MCP server whose whole purpose is that it cann
 
 ## The rule
 
-Never add a code path that sends mail. That means no send tool, no Gmail send endpoint, no SMTP, no `gmail.send`, `gmail.compose` or full-mailbox scope, and no calendar option that asks Google to notify guests.
+Never add a code path that sends mail. That means no send tool, no Gmail send endpoint, no SMTP, no `gmail.send`, `gmail.compose`, or full-mailbox scope, and no calendar option that asks Google to notify guests.
 
 `tests/test_no_send.py` enforces this. If it fails, remove what you added. Do not edit that test to make it pass, unless you are adding a read-only or draft-only tool to its tool list.
 
